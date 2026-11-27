@@ -157,6 +157,6 @@ This project demonstrates how NumPy supports numerical computation and how Panda
 
 **Aspiring Data Analyst**
 
-**Excel * SQL * POWER BI * PYTHON**
+**Excel * SQL * Power BI * Python**
 
 ✨ *Exploring data and building practical Python data analysis skills with NumPy and Pandas.*
